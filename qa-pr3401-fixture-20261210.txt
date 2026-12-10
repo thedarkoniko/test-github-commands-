@@ -1,0 +1,1 @@
+Temporary synthetic QA fixture for the Northstar connector permission test.
